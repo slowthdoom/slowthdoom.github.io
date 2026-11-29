@@ -185,10 +185,7 @@ h3 { margin: 0; line-height: 1.1; }
 .door-labels { padding-left: var(--gutter); background: var(--bone); color: var(--night); }
 .door-promoters { padding-right: var(--gutter); background: var(--purple); color: #fff; }
 .door h2 { font-size: clamp(30px, 3.4vw, 50px); margin-bottom: 16px; }
-.door p { margin: 0 0 24px; max-width: 460px; font-size: 18px; line-height: 1.5; }
-.door .button { margin-top: auto; }
-.door-labels .button:hover { background: var(--purple); color: #fff; }
-.door a:focus-visible { outline-color: var(--night); }
+.door p { margin: 0; max-width: 460px; font-size: 18px; line-height: 1.5; }
 
 /* contact */
 .contact { padding: 96px 0; background: linear-gradient(#08060cdd, #3b0d63aa), url("assets/photos/slowth-grove.jpg") center 34% / cover; }
