@@ -10,7 +10,7 @@ AUDIO = {'.wav', '.mp3', '.flac', '.aif', '.aiff', '.m4a', '.ogg', '.opus', '.wm
 # Every outside address must be added here on purpose.
 ALLOWED_HOSTS = {
     'slowthdoom.github.io', 'www.skraeckoedlan.com', 'vimeo.com', 'www.instagram.com',
-    'samply.app',
+    'samply.app', 'www.facebook.com',
 }
 errors = []
 
